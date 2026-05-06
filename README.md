@@ -4,7 +4,7 @@
 
 ---
 
-## 📋 Mục lục
+##  Mục lục
 
 1. [Giới thiệu](#-giới-thiệu)
 2. [Kiến trúc hệ thống](#-kiến-trúc-hệ-thống)
@@ -21,18 +21,18 @@
 
 ---
 
-## 🌟 Giới thiệu
+##  Giới thiệu
 
 **Smart Camera** là hệ thống camera giám sát thông minh sử dụng AI để:
 
-- 🔍 **Phát hiện người** trong khung hình theo thời gian thực bằng **YOLOv8**
-- 👤 **Nhận diện khuôn mặt** với độ chính xác cao bằng **ArcFace + FAISS**
-- 🚨 **Cảnh báo tức thì** khi phát hiện người lạ (lưu ảnh + gửi FCM push notification)
-- 📱 **Quản lý qua app mobile** (xem stream, thêm/xoá khuôn mặt, xem lịch sử cảnh báo)
+-  **Phát hiện người** trong khung hình theo thời gian thực bằng **YOLOv8**
+-  **Nhận diện khuôn mặt** với độ chính xác cao bằng **ArcFace + FAISS**
+-  **Cảnh báo tức thì** khi phát hiện người lạ (lưu ảnh + gửi FCM push notification)
+-  **Quản lý qua app mobile** (xem stream, thêm/xoá khuôn mặt, xem lịch sử cảnh báo)
 
 ---
 
-## 🏗️ Kiến trúc hệ thống
+##  Kiến trúc hệ thống
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -65,7 +65,7 @@
 
 ---
 
-## 🔧 Công nghệ sử dụng
+##  Công nghệ sử dụng
 
 ### Backend (Python)
 
@@ -90,7 +90,7 @@
 
 ---
 
-## 📂 Cấu trúc project
+##  Cấu trúc project
 
 ```
 smart_camera/
@@ -130,7 +130,7 @@ smart_camera/
 
 ---
 
-## 💻 Yêu cầu hệ thống
+##  Yêu cầu hệ thống
 
 ### Backend
 - **Python** 3.9 – 3.11 (khuyến nghị 3.10)
@@ -147,7 +147,7 @@ smart_camera/
 
 ---
 
-## 🚀 Cài đặt & Chạy Backend
+##  Cài đặt & Chạy Backend
 
 ### Bước 1: Clone repository
 
@@ -215,11 +215,11 @@ Server khởi động tại: **`http://localhost:5000`**
   ========================================
 ```
 
-> ⚠️ Lần đầu chạy cần có FAISS index. Hãy đăng ký ít nhất 1 khuôn mặt trước (xem phần tiếp theo).
+>  Lần đầu chạy cần có FAISS index. Hãy đăng ký ít nhất 1 khuôn mặt trước (xem phần tiếp theo).
 
 ---
 
-## 👤 Đăng ký khuôn mặt (Training)
+##  Đăng ký khuôn mặt (Training)
 
 Có **2 cách** để đăng ký khuôn mặt mới:
 
@@ -300,7 +300,7 @@ Mở file cấu hình trong `lib/core/` và cập nhật IP của máy chủ bac
 const String BASE_URL = 'http://192.168.x.x:5000';
 ```
 
-> 💡 Lấy IP bằng lệnh `ipconfig` (Windows) hoặc `ifconfig` (Linux/macOS).  
+>  Lấy IP bằng lệnh `ipconfig` (Windows) hoặc `ifconfig` (Linux/macOS).  
 > Điện thoại và máy tính phải **cùng mạng WiFi**.
 
 ### Bước 4: Cấp quyền Android
@@ -321,7 +321,7 @@ flutter run
 
 ---
 
-## 📡 API Reference
+## API Reference
 
 Base URL: `http://<server-ip>:5000`
 
@@ -388,7 +388,7 @@ Body:
 
 ---
 
-## 🔥 Cấu hình Firebase (Push Notification)
+## Cấu hình Firebase (Push Notification)
 
 > Bỏ qua bước này nếu không cần push notification.
 
@@ -404,7 +404,7 @@ Body:
 2. Click **Generate new private key**
 3. Lưu file JSON tải về thành: `backend/serviceAccountKey.json`
 
-> ⚠️ File này đã được `.gitignore` — **KHÔNG** commit lên Git!
+> File này đã được `.gitignore` — **KHÔNG** commit lên Git!
 
 ### Bước 3: Thêm Firebase vào Flutter App
 
@@ -432,7 +432,7 @@ await http.post(
 
 ---
 
-## 🔄 Luồng hoạt động
+## Luồng hoạt động
 
 ```
 Camera (30 FPS)
@@ -457,7 +457,7 @@ Thread 4: WebSocket Broadcaster → Flutter App
 
 ---
 
-## ⚙️ Tham số điều chỉnh
+##  Tham số điều chỉnh
 
 ### Backend (`api.py`)
 
@@ -497,7 +497,7 @@ def should_alert(self, track_id, cooldown_sec=30):
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Camera không mở được
 ```python
@@ -523,12 +523,12 @@ CAMERA_INDEX = 1
 
 ---
 
-## 📄 License
+##  License
 
 MIT License — free for academic and personal use.
 
 ---
 
-## 👨‍💻 Tác giả
+##  Tác giả
 
 Dự án được phát triển phục vụ mục đích học thuật và nghiên cứu.
